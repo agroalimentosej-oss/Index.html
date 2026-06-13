@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AV Cosmetics & Styling | Marca Personal y Maquillaje de Lujo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+      /* Paleta de Colores de Lujo */
+      :root {
+        --vinotinto: #630d16;
+        --beige: #f5f5dc;
+        --oro: #c5a059;
+        --negro: #1a1a1a;
+        --blanco: #ffffff;
+        --gris-claro: #faf8f5;
+        --gris-texto: #4a4a4a;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Montserrat', sans-serif;
+        background-color: var(--gris-claro);
+        color: var(--negro);
+        line-height: 1.7;
+      }
+
+      h1, h2, h3, h4 {
+        font-family: 'Playfair Display', serif;
+        color: var(--vinotinto);
+        margin: 0 0 15px 0;
+        font-weight: 600;
+      }
+
+      p {
+        color: var(--gris-texto);
+        margin-bottom: 20px;
+        font-weight: 300;
+      }
+
+      /* Navbar Superior Estacionaria */
+      header {
+        background-color: var(--blanco);
+        padding: 20px 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 2px solid var(--oro);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+      }
+
+      .logo {
+        font-size: 1.6rem;
+        font-weight: 700;
+        letter-spacing: 3px;
+        color: var(--vinotinto);
+        font-family: 'Playfair Display', serif;
+        text-decoration: none;
+      }
+
+      nav {
+        display: flex;
+        gap: 25px;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: var(--negro);
+        font-weight: 500;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        letter-spacing: 1.5px;
+        transition: color 0.3s ease;
+      }
+
+      nav a:hover {
+        color: var(--oro);
+      }
+
+      /* Hero Section */
+      .hero {
+        height: 85vh;
+        background: linear-gradient(rgba(26, 26, 26, 0.5), rgba(26, 26, 26, 0.5)), url('URL_DE_TU_IMAGEN_MODELO') no-repeat center center/cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: var(--blanco);
+        text-align: center;
+        padding: 0 20px;
+      }
+
+      .hero h1 {
+        color: var(--blanco);
+        font-size: 3.8rem;
+        max-width: 900px;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+      }
+
+      .hero p {
+        color: var(--beige);
+        font-size: 1.3rem;
+        font-weight: 400;
+        letter-spacing: 2px;
+        margin-bottom: 40px;
+        max-width: 600px;
+      }
+
+      /* Botones de Acción Especiales */
+      .btn-luxury {
+        display: inline-block;
+        background-color: var(--vinotinto);
+        color: var(--blanco);
+        padding: 16px 45px;
+        text-decoration: none;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 2px;
+        transition: all 0.4s ease;
+        border: 1px solid var(--oro);
+      }
+
+      .btn-luxury:hover {
+        background-color: var(--negro);
+        color: var(--oro);
+        border-color: var(--blanco);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      }
+
+      .btn-outline {
+        display: inline-block;
+        background: transparent;
+        color: var(--vinotinto);
+        border: 1px solid var(--vinotinto);
+        padding: 12px 30px;
+        text-decoration: none;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        margin-top: 15px;
+      }
+
+      .btn-outline:hover {
+        background-color: var(--vinotinto);
+        color: var(--blanco);
+        border-color: var(--oro);
+      }
+
+      /* Estructuración de Contenedores */
+      .section-padding {
+        padding: 100px 20px;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .bg-white {
+        background-color: var(--blanco);
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 2.8rem;
+      }
+
+      .section-subtitle {
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 60px auto;
+        font-size: 1.05rem;
+        color: var(--gris-texto);
+      }
+
+      .section-title::after {
+        content: '';
+        display: block;
+        width: 70px;
+        height: 2px;
+        background-color: var(--oro);
+        margin: 15px auto 0 auto;
+      }
+
+      /* Bloques de Exposición de Filosofía y Detalles */
+      .editorial-block {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+        margin-bottom: 80px;
+      }
+
+      .editorial-block.reverse {
+        direction: rtl;
+      }
+
+      .editorial-block.reverse .editorial-text {
+        direction: ltr;
+      }
+
+      .editorial-img {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+        border-left: 4px solid var(--oro);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+      }
+
+      /* Grid de Servicios */
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+      }
+
+      .service-card {
+        background: var(--blanco);
+        border: 1px solid rgba(197, 160, 89, 0.2);
+        padding: 40px 30px;
+        text-align: center;
+        transition: all 0.4s ease;
+      }
+
+      .service-card:hover {
+        transform: translateY(-5px);
+        border-color: var(--vinotinto);
+        box-shadow: 0 15px 30px rgba(99, 13, 22, 0.05);
+      }
+
+      .service-card h3 {
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+      }
+
+      .service-card ul {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 25px 0;
+        text-align: left;
+      }
+
+      .service-card ul li {
+        font-size: 0.9rem;
+        color: var(--gris-texto);
+        margin-bottom: 10px;
+        position: relative;
+        padding-left: 20px;
+      }
+
+      .service-card ul li::before {
+        content: '✦';
+        position: absolute;
+        left: 0;
+        color: var(--oro);
+      }
+
+      /* Grid Clásico de Productos y Stands */
+      .grid-products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 40px;
+      }
+
+      .card {
+        background: var(--blanco);
+        border: 1px solid rgba(0,0,0,0.03);
+        overflow: hidden;
+        transition: all 0.4s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+      }
+
+      .card img {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+      }
+
+      .card-body {
+        padding: 35px 30px;
+        text-align: center;
+      }
+
+      /* Footer Premium */
+      footer {
+        background-color: var(--negro);
+        color: var(--beige);
+        text-align: center;
+        padding: 70px 20px;
+        border-top: 3px solid var(--oro);
+      }
+
+      footer p {
+        color: #a8a8a8;
+        margin: 8px 0;
+      }
+
+      footer .whatsapp-footer {
+        color: var(--oro);
+        text-decoration: none;
+        font-size: 1.3rem;
+        font-weight: 500;
+        display: inline-block;
+        margin-top: 15px;
+        letter-spacing: 1px;
+        transition: color 0.3s;
+      }
+
+      footer .whatsapp-footer:hover {
+        color: var(--blanco);
+      }
+
+      /* Responsive Media Queries */
+      @media (max-width: 992px) {
+        .editorial-block, .editorial-block.reverse {
+          grid-template-columns: 1fr;
+          gap: 30px;
+          direction: ltr;
+        }
+        .editorial-img {
+          height: 350px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          gap: 20px;
+          padding: 20px;
+        }
+        nav {
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 15px;
+        }
+        .hero h1 {
+          font-size: 2.4rem;
+        }
+        .section-title {
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Menú de Navegación -->
+    <header>
+      <a href="#" class="logo">AV COSMETICS</a>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#cursos">Marca Personal & Cursos</a>
+        <a href="#productos">Productos</a>
+        <a href="#stands">Stands</a>
+      </nav>
+    </header>
+
+    <!-- Zona Hero -->
+    <section class="hero">
+      <h1>Convierte en Tu Mejor Versión</h1>
+      <p>Elegancia, Alta Cosmética y el Poder Estético de tu Marca Personal.</p>
+      <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola%20Ale%20Valentina,%20quiero%20agendar%20una%20cita%20o%20asesor%C3%ADa%20de%20belleza%20VIP." target="_blank" class="btn-luxury">Agendar Cita VIP</a>
+    </section>
+
+    <!-- Sección 1: Servicios de Maquillaje y Peinado -->
+    <section class="section-padding container" id="servicios">
+      <h2 class="section-title">Servicios de Maquillaje & Styling Pro</h2>
+      <p class="section-subtitle">Diseños de imagen de alto impacto conceptualizados para resistir jornadas extensas, cámaras de alta definición y luces de estudio. No es solo maquillar, es esculpir tu presencia.</p>
+      
+      <div class="services-grid">
+        <!-- Servicio Casual & Social -->
+        <div class="service-card">
+          <h3>Social & Eventos</h3>
+          <p>Para citas especiales, galas o cocteles casuales donde busques destacar de forma natural pero impecable.</p>
+          <ul>
+            <li>Preparación de piel blindada</li>
+            <li>Maquillaje de ojos personalizado</li>
+            <li>Ondas fluidas o recogidos chic</li>
+          </ul>
+          <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola,%20me%20gustar%C3%ADa%20cotizar%20el%20servicio%20de%20Maquillaje%20y%20Peinado%20Social." target="_blank" class="btn-outline">Reservar</a>
+        </div>
+
+        <!-- Servicio Bodas -->
+        <div class="service-card">
+          <h3>Bridal Premium</h3>
+          <p>Un diseño exclusivo para novias. Buscamos la perfecta armonía entre la fotografía digital y el impacto en vivo.</p>
+          <ul>
+            <li>Prueba previa de styling</li>
+            <li>Maquillaje de alta resistencia waterproof</li>
+            <li>Colocación de velo y tocado pulido</li>
+          </ul>
+          <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola!%20Quisiera%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20Novias%20(Bridal)." target="_blank" class="btn-outline">Consultar</a>
+        </div>
+
+        <!-- Servicio Corporativo -->
+        <div class="service-card">
+          <h3>Business & Corporate</h3>
+          <p>Diseñado para ejecutivas, conferencistas y directoras. Proyecta credibilidad, liderazgo y simetría analítica.</p>
+          <ul>
+            <li>Acabado mate de larga duración</li>
+            <li>Estilismo capilar estructurado</li>
+            <li>Neutralización de fatiga facial</li>
+          </ul>
+          <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola,%20solicito%20presupuesto%20para%20maquillaje%20corporativo%20/%20sesi%C3%B3n%20de%20fotos." target="_blank" class="btn-outline">Cotizar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 2: Cursos y Filosofía de Marca Personal (Bloques Editoriales) -->
+    <section class="section-padding bg-white" id="cursos">
+      <div class="container">
+        <h2 class="section-title">La Psicología de la Imagen</h2>
+        <p class="section-subtitle">Cómo te ves determina cómo el mundo te trata. La estética no es vanidad superficial; es la herramienta de comunicación no verbal más poderosa de tu marca personal.</p>
+
+        <!-- Bloque 1: Importancia de la Percepción -->
+        <div class="editorial-block">
+          <img src="URL_IMAGEN_CURSO" alt="Clase de Marca Personal con Ale Valentina" class="editorial-img">
+          <div class="editorial-text">
+            <h3>¿Cómo te percibe el mundo?</h3>
+            <p>Estudios de psicología social demuestran que las personas formulan un juicio sobre tu autoridad, capacidad económica y confianza en los primeros 7 segundos de mirarte. Tu rostro es tu carta de presentación ejecutiva.</p>
+            <p>Aprender a estructurar un maquillaje casual acertado te permite controlar la narrativa de tu presencia, asegurándote de proyectar consistencia entre tus habilidades profesionales y tu embalaje visual.</p>
+          </div>
+        </div>
+
+        <!-- Bloque 2: Automaquillaje Avanzado -->
+        <div class="editorial-block reverse">
+          <img src="URL_DE_OTRA_IMAGEN_CURSO" alt="Taller de Automaquillaje Pro" class="editorial-img">
+          <div class="editorial-text">
+            <h3>Masterclass en Automaquillaje</h3>
+            <p>Nuestros talleres privados de automaquillaje van mucho más allá de aplicar sombras. Te enseñamos ingeniería de tu propio rostro: visagismo para equilibrar tus facciones, teoría del color aplicada a tu tono de piel y técnicas rápidas para entornos de negocios y eventos de imprevisto.</p>
+            <h4>Modalidades Disponibles:</h4>
+            <p>• <strong>Casual & Everyday Glam:</strong> Despacha la fatiga diaria en 15 minutos.<br>
+            • <strong>Power Image & Marca Personal:</strong> Posicionamiento visual para conferencias, videos institucionales y juntas de alta dirección.</p>
+            <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola!%20Quisiera%20conocer%20fechas%20y%20precios%20de%20los%20Cursos%20de%20Automaquillaje." target="_blank" class="btn-luxury">Cupos Disponibles</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 3: Productos y Tienda -->
+    <section class="section-padding container" id="productos">
+      <h2 class="section-title">Línea de Cosméticos Premium</h2>
+      <p class="section-subtitle">Las herramientas utilizadas en nuestros talleres y servicios, ahora a tu alcance. Fórmulas de alta pigmentación creadas bajo estándares profesionales.</p>
+      
+      <div class="grid-products">
+        <article class="card">
+          <img src="URL_IMAGEN_PRODUCTOS_AV" alt="Kits Exclusivos de Cosméticos">
+          <div class="card-body">
+            <h3>Kits de Sombras Exclusivos</h3>
+            <p>Gama cromática de alta fidelidad diseñada para transiciones impecables del día a la noche.</p>
+            <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola,%20quiero%20ver%20el%20cat%C3%A1logo%20disponible%20de%20productos." target="_blank" class="btn-outline">Ver Catálogo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sección 4: Stands e Infraestructura Global -->
+    <section class="section-padding bg-white" id="stands">
+      <div class="container">
+        <h2 class="section-title">Exhibiciones Globales & Stands</h2>
+        <p class="section-subtitle">Presencia internacional en las convenciones estéticas y eventos corporativos de mayor renombre.</p>
+        
+        <div class="grid-products">
+          <article class="card">
+            <img src="URL_IMAGEN_STAND" alt="Stands AV Cosmetics Internacional">
+            <div class="card-body">
+              <h3>Puntos de Experiencia VIP</h3>
+              <p>Visita nuestros stands interactivos donde realizamos diagnósticos de piel exprés y asesorías exprés de marca personal.</p>
+              <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola,%20quisiera%20saber%20d%C3%B3nde%20ser%C3%A1%20la%20pr%C3%B3xima%20exhibici%C3%B3n%20de%20la%20marca." target="_blank" class="btn-outline">Cronograma de Eventos</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer / Datos de Contacto Directo -->
+    <footer>
+      <p>&copy; 2026 AV Cosmetics & Styling. Todos los derechos reservados.</p>
+      <p>Diseño de Imagen Profesional & Estética Ejecutiva.</p>
+      <p>Contacto Directo Vía WhatsApp:</p>
+      <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola%20Ale%20Valentina,%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20deseo%20m%C3%A1s%20informaci%C3%B3n." target="_blank" class="whatsapp-footer">+58 412-2028984</a>
+      <br><br>
+      <p style="font-size: 0.85rem;">Síguenos en Instagram: <a href="https://instagram.com/soyalevalentina" target="_blank" style="color: var(--oro); text-decoration: none;">@soyalevalentina</a></p>
+    </footer>
+
+  </body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AV Cosmetics & Styling | Marca Personal y Maquillaje de Lujo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+      /* Paleta de Colores de Lujo */
+      :root {
+        --vinotinto: #630d16;
+        --beige: #f5f5dc;
+        --oro: #c5a059;
+        --negro: #1a1a1a;
+        --blanco: #ffffff;
+        --gris-claro: #faf8f5;
+        --gris-texto: #4a4a4a;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Montserrat', sans-serif;
+        background-color: var(--gris-claro);
+        color: var(--negro);
+        line-height: 1.7;
+      }
+
+      h1, h2, h3, h4 {
+        font-family: 'Playfair Display', serif;
+        color: var(--vinotinto);
+        margin: 0 0 15px 0;
+        font-weight: 600;
+      }
+
+      p {
+        color: var(--gris-texto);
+        margin-bottom: 20px;
+        font-weight: 300;
+      }
+
+      /* Navbar Superior Estacionaria */
+      header {
+        background-color: var(--blanco);
+        padding: 20px 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 2px solid var(--oro);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+      }
+
+      .logo {
+        font-size: 1.6rem;
+        font-weight: 700;
+        letter-spacing: 3px;
+        color: var(--vinotinto);
+        font-family: 'Playfair Display', serif;
+        text-decoration: none;
+      }
+
+      nav {
+        display: flex;
+        gap: 25px;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: var(--negro);
+        font-weight: 500;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        letter-spacing: 1.5px;
+        transition: color 0.3s ease;
+      }
+
+      nav a:hover {
+        color: var(--oro);
+      }
+
+      /* Hero Section */
+      .hero {
+        height: 85vh;
+        background: linear-gradient(rgba(26, 26, 26, 0.5), rgba(26, 26, 26, 0.5)), url('URL_DE_TU_IMAGEN_MODELO') no-repeat center center/cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: var(--blanco);
+        text-align: center;
+        padding: 0 20px;
+      }
+
+      .hero h1 {
+        color: var(--blanco);
+        font-size: 3.8rem;
+        max-width: 900px;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+      }
+
+      .hero p {
+        color: var(--beige);
+        font-size: 1.3rem;
+        font-weight: 400;
+        letter-spacing: 2px;
+        margin-bottom: 40px;
+        max-width: 600px;
+      }
+
+      /* Botones de Acción Especiales */
+      .btn-luxury {
+        display: inline-block;
+        background-color: var(--vinotinto);
+        color: var(--blanco);
+        padding: 16px 45px;
+        text-decoration: none;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 2px;
+        transition: all 0.4s ease;
+        border: 1px solid var(--oro);
+      }
+
+      .btn-luxury:hover {
+        background-color: var(--negro);
+        color: var(--oro);
+        border-color: var(--blanco);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      }
+
+      .btn-outline {
+        display: inline-block;
+        background: transparent;
+        color: var(--vinotinto);
+        border: 1px solid var(--vinotinto);
+        padding: 12px 30px;
+        text-decoration: none;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        margin-top: 15px;
+      }
+
+      .btn-outline:hover {
+        background-color: var(--vinotinto);
+        color: var(--blanco);
+        border-color: var(--oro);
+      }
+
+      /* Estructuración de Contenedores */
+      .section-padding {
+        padding: 100px 20px;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .bg-white {
+        background-color: var(--blanco);
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 2.8rem;
+      }
+
+      .section-subtitle {
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 60px auto;
+        font-size: 1.05rem;
+        color: var(--gris-texto);
+      }
+
+      .section-title::after {
+        content: '';
+        display: block;
+        width: 70px;
+        height: 2px;
+        background-color: var(--oro);
+        margin: 15px auto 0 auto;
+      }
+
+      /* Bloques de Exposición de Filosofía y Detalles */
+      .editorial-block {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+        margin-bottom: 80px;
+      }
+
+      .editorial-block.reverse {
+        direction: rtl;
+      }
+
+      .editorial-block.reverse .editorial-text {
+        direction: ltr;
+      }
+
+      .editorial-img {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+        border-left: 4px solid var(--oro);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+      }
+
+      /* Grid de Servicios */
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+      }
+
+      .service-card {
+        background: var(--blanco);
+        border: 1px solid rgba(197, 160, 89, 0.2);
+        padding: 40px 30px;
+        text-align: center;
+        transition: all 0.4s ease;
+      }
+
+      .service-card:hover {
+        transform: translateY(-5px);
+        border-color: var(--vinotinto);
+        box-shadow: 0 15px 30px rgba(99, 13, 22, 0.05);
+      }
+
+      .service-card h3 {
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+      }
+
+      .service-card ul {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 25px 0;
+        text-align: left;
+      }
+
+      .service-card ul li {
+        font-size: 0.9rem;
+        color: var(--gris-texto);
+        margin-bottom: 10px;
+        position: relative;
+        padding-left: 20px;
+      }
+
+      .service-card ul li::before {
+        content: '✦';
+        position: absolute;
+        left: 0;
+        color: var(--oro);
+      }
+
+      /* Grid Clásico de Productos y Stands */
+      .grid-products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 40px;
+      }
+
+      .card {
+        background: var(--blanco);
+        border: 1px solid rgba(0,0,0,0.03);
+        overflow: hidden;
+        transition: all 0.4s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+      }
+
+      .card img {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+      }
+
+      .card-body {
+        padding: 35px 30px;
+        text-align: center;
+      }
+
+      /* Footer Premium */
+      footer {
+        background-color: var(--negro);
+        color: var(--beige);
+        text-align: center;
+        padding: 70px 20px;
+        border-top: 3px solid var(--oro);
+      }
+
+      footer p {
+        color: #a8a8a8;
+        margin: 8px 0;
+      }
+
+      footer .whatsapp-footer {
+        color: var(--oro);
+        text-decoration: none;
+        font-size: 1.3rem;
+        font-weight: 500;
+        display: inline-block;
+        margin-top: 15px;
+        letter-spacing: 1px;
+        transition: color 0.3s;
+      }
+
+      footer .whatsapp-footer:hover {
+        color: var(--blanco);
+      }
+
+      /* Responsive Media Queries */
+      @media (max-width: 992px) {
+        .editorial-block, .editorial-block.reverse {
+          grid-template-columns: 1fr;
+          gap: 30px;
+          direction: ltr;
+        }
+        .editorial-img {
+          height: 350px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          gap: 20px;
+          padding: 20px;
+        }
+        nav {
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 15px;
+        }
+        .hero h1 {
+          font-size: 2.4rem;
+        }
+        .section-title {
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Menú de Navegación -->
+    <header>
+      <a href="#" class="logo">AV COSMETICS</a>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#cursos">Marca Personal & Cursos</a>
+        <a href="#productos">Productos</a>
+        <a href="#stands">Stands</a>
+      </nav>
+    </header>
+
+    <!-- Zona Hero -->
+    <section class="hero">
+      <h1>Convierte en Tu Mejor Versión</h1>
+      <p>Elegancia, Alta Cosmética y el Poder Estético de tu Marca Personal.</p>
+      <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola%20Ale%20Valentina,%20quiero%20agendar%20una%20cita%20o%20asesor%C3%ADa%20de%20belleza%20VIP." target="_blank" class="btn-luxury">Agendar Cita VIP</a>
+    </section>
+
+    <!-- Sección 1: Servicios de Maquillaje y Peinado -->
+    <section class="section-padding container" id="servicios">
+      <h2 class="section-title">Servicios de Maquillaje & Styling Pro</h2>
+      <p class="section-subtitle">Diseños de imagen de alto impacto conceptualizados para resistir jornadas extensas, cámaras de alta definición y luces de estudio. No es solo maquillar, es esculpir tu presencia.</p>
+      
+      <div class="services-grid">
+        <!-- Servicio Casual & Social -->
+        <div class="service-card">
+          <h3>Social & Eventos</h3>
+          <p>Para citas especiales, galas o cocteles casuales donde busques destacar de forma natural pero impecable.</p>
+          <ul>
+            <li>Preparación de piel blindada</li>
+            <li>Maquillaje de ojos personalizado</li>
+            <li>Ondas fluidas o recogidos chic</li>
+          </ul>
+          <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola,%20me%20gustar%C3%ADa%20cotizar%20el%20servicio%20de%20Maquillaje%20y%20Peinado%20Social." target="_blank" class="btn-outline">Reservar</a>
+        </div>
+
+        <!-- Servicio Bodas -->
+        <div class="service-card">
+          <h3>Bridal Premium</h3>
+          <p>Un diseño exclusivo para novias. Buscamos la perfecta armonía entre la fotografía digital y el impacto en vivo.</p>
+          <ul>
+            <li>Prueba previa de styling</li>
+            <li>Maquillaje de alta resistencia waterproof</li>
+            <li>Colocación de velo y tocado pulido</li>
+          </ul>
+          <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola!%20Quisiera%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20Novias%20(Bridal)." target="_blank" class="btn-outline">Consultar</a>
+        </div>
+
+        <!-- Servicio Corporativo -->
+        <div class="service-card">
+          <h3>Business & Corporate</h3>
+          <p>Diseñado para ejecutivas, conferencistas y directoras. Proyecta credibilidad, liderazgo y simetría analítica.</p>
+          <ul>
+            <li>Acabado mate de larga duración</li>
+            <li>Estilismo capilar estructurado</li>
+            <li>Neutralización de fatiga facial</li>
+          </ul>
+          <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola,%20solicito%20presupuesto%20para%20maquillaje%20corporativo%20/%20sesi%C3%B3n%20de%20fotos." target="_blank" class="btn-outline">Cotizar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 2: Cursos y Filosofía de Marca Personal (Bloques Editoriales) -->
+    <section class="section-padding bg-white" id="cursos">
+      <div class="container">
+        <h2 class="section-title">La Psicología de la Imagen</h2>
+        <p class="section-subtitle">Cómo te ves determina cómo el mundo te trata. La estética no es vanidad superficial; es la herramienta de comunicación no verbal más poderosa de tu marca personal.</p>
+
+        <!-- Bloque 1: Importancia de la Percepción -->
+        <div class="editorial-block">
+          <img src="URL_IMAGEN_CURSO" alt="Clase de Marca Personal con Ale Valentina" class="editorial-img">
+          <div class="editorial-text">
+            <h3>¿Cómo te percibe el mundo?</h3>
+            <p>Estudios de psicología social demuestran que las personas formulan un juicio sobre tu autoridad, capacidad económica y confianza en los primeros 7 segundos de mirarte. Tu rostro es tu carta de presentación ejecutiva.</p>
+            <p>Aprender a estructurar un maquillaje casual acertado te permite controlar la narrativa de tu presencia, asegurándote de proyectar consistencia entre tus habilidades profesionales y tu embalaje visual.</p>
+          </div>
+        </div>
+
+        <!-- Bloque 2: Automaquillaje Avanzado -->
+        <div class="editorial-block reverse">
+          <img src="URL_DE_OTRA_IMAGEN_CURSO" alt="Taller de Automaquillaje Pro" class="editorial-img">
+          <div class="editorial-text">
+            <h3>Masterclass en Automaquillaje</h3>
+            <p>Nuestros talleres privados de automaquillaje van mucho más allá de aplicar sombras. Te enseñamos ingeniería de tu propio rostro: visagismo para equilibrar tus facciones, teoría del color aplicada a tu tono de piel y técnicas rápidas para entornos de negocios y eventos de imprevisto.</p>
+            <h4>Modalidades Disponibles:</h4>
+            <p>• <strong>Casual & Everyday Glam:</strong> Despacha la fatiga diaria en 15 minutos.<br>
+            • <strong>Power Image & Marca Personal:</strong> Posicionamiento visual para conferencias, videos institucionales y juntas de alta dirección.</p>
+            <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola!%20Quisiera%20conocer%20fechas%20y%20precios%20de%20los%20Cursos%20de%20Automaquillaje." target="_blank" class="btn-luxury">Cupos Disponibles</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 3: Productos y Tienda -->
+    <section class="section-padding container" id="productos">
+      <h2 class="section-title">Línea de Cosméticos Premium</h2>
+      <p class="section-subtitle">Las herramientas utilizadas en nuestros talleres y servicios, ahora a tu alcance. Fórmulas de alta pigmentación creadas bajo estándares profesionales.</p>
+      
+      <div class="grid-products">
+        <article class="card">
+          <img src="URL_IMAGEN_PRODUCTOS_AV" alt="Kits Exclusivos de Cosméticos">
+          <div class="card-body">
+            <h3>Kits de Sombras Exclusivos</h3>
+            <p>Gama cromática de alta fidelidad diseñada para transiciones impecables del día a la noche.</p>
+            <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola,%20quiero%20ver%20el%20cat%C3%A1logo%20disponible%20de%20productos." target="_blank" class="btn-outline">Ver Catálogo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sección 4: Stands e Infraestructura Global -->
+    <section class="section-padding bg-white" id="stands">
+      <div class="container">
+        <h2 class="section-title">Exhibiciones Globales & Stands</h2>
+        <p class="section-subtitle">Presencia internacional en las convenciones estéticas y eventos corporativos de mayor renombre.</p>
+        
+        <div class="grid-products">
+          <article class="card">
+            <img src="URL_IMAGEN_STAND" alt="Stands AV Cosmetics Internacional">
+            <div class="card-body">
+              <h3>Puntos de Experiencia VIP</h3>
+              <p>Visita nuestros stands interactivos donde realizamos diagnósticos de piel exprés y asesorías exprés de marca personal.</p>
+              <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola,%20quisiera%20saber%20d%C3%B3nde%20ser%C3%A1%20la%20pr%C3%B3xima%20exhibici%C3%B3n%20de%20la%20marca." target="_blank" class="btn-outline">Cronograma de Eventos</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer / Datos de Contacto Directo -->
+    <footer>
+      <p>&copy; 2026 AV Cosmetics & Styling. Todos los derechos reservados.</p>
+      <p>Diseño de Imagen Profesional & Estética Ejecutiva.</p>
+      <p>Contacto Directo Vía WhatsApp:</p>
+      <a href="https://api.whatsapp.com/send?phone=584122028984&text=Hola%20Ale%20Valentina,%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20deseo%20m%C3%A1s%20informaci%C3%B3n." target="_blank" class="whatsapp-footer">+58 412-2028984</a>
+      <br><br>
+      <p style="font-size: 0.85rem;">Síguenos en Instagram: <a href="https://instagram.com/soyalevalentina" target="_blank" style="color: var(--oro); text-decoration: none;">@soyalevalentina</a></p>
+    </footer>
+
+  </body>
+</html>
